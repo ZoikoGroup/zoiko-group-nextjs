@@ -1,4 +1,5 @@
-"use server";
+// Runs in the browser: the site is a static export (output: "export"), which
+// does not support Server Actions. Delivery will need an external endpoint.
 
 export type ConsultationState = {
   status: "idle" | "error" | "unconfigured";
