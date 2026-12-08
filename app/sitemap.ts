@@ -1,5 +1,8 @@
 import type { MetadataRoute } from "next";
 
+// Required by `output: "export"`: the sitemap is generated at build time.
+export const dynamic = "force-static";
+
 const BASE_URL = "https://zoikogroup.com";
 const LAST_MODIFIED = "2026-11-30T08:27:15+00:00";
 
